@@ -1,0 +1,16 @@
+{
+  "name": "Órdenes de Café",
+  "short_name": "Café Derrama'o",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://i.imgur.com/dL35yv5.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
